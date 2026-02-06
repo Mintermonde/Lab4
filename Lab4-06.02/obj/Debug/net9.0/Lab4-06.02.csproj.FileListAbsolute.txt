@@ -1,0 +1,14 @@
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\bin\Debug\net9.0\Lab4-06.02.exe
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\bin\Debug\net9.0\Lab4-06.02.deps.json
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\bin\Debug\net9.0\Lab4-06.02.runtimeconfig.json
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\bin\Debug\net9.0\Lab4-06.02.dll
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\bin\Debug\net9.0\Lab4-06.02.pdb
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\obj\Debug\net9.0\Lab4-06.02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\obj\Debug\net9.0\Lab4-06.02.AssemblyInfoInputs.cache
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\obj\Debug\net9.0\Lab4-06.02.AssemblyInfo.cs
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\obj\Debug\net9.0\Lab4-06.02.csproj.CoreCompileInputs.cache
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\obj\Debug\net9.0\Lab4-06.02.dll
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\obj\Debug\net9.0\refint\Lab4-06.02.dll
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\obj\Debug\net9.0\Lab4-06.02.pdb
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\obj\Debug\net9.0\Lab4-06.02.genruntimeconfig.cache
+C:\Users\h123\source\repos\Lab4-06.02\Lab4-06.02\obj\Debug\net9.0\ref\Lab4-06.02.dll
